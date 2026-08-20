@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A2ZT786-21 | Amazon Deals</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f5f5f5;
+  color:#222;
+}
+
+header{
+  background:#81069C;
+  color:white;
+  text-align:center;
+  padding:25px 15px;
+}
+
+header h1{
+  margin:0;
+  font-size:30px;
+}
+
+header p{
+  margin:8px 0 0;
+}
+
+.container{
+  max-width:700px;
+  margin:30px auto;
+  padding:15px;
+}
+
+.search-box{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 3px 12px rgba(0,0,0,.12);
+  text-align:center;
+}
+
+.search-box h2{
+  color:#81069C;
+}
+
+.search{
+  display:flex;
+  gap:8px;
+  margin-top:20px;
+}
+
+.search input{
+  flex:1;
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  font-size:16px;
+}
+
+.search button{
+  background:#81069C;
+  color:white;
+  border:0;
+  padding:14px 20px;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.search button:hover{
+  opacity:.9;
+}
+
+.note{
+  margin-top:20px;
+  font-size:14px;
+  color:#666;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  font-size:13px;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>A2ZT786-21</h1>
+  <p>Amazon Products & Deals</p>
+</header>
+
+<div class="container">
+
+  <div class="search-box">
+
+    <h2>Amazon पर Product खोजें</h2>
+
+    <div class="search">
+
+      <input
+        type="text"
+        id="product"
+        placeholder="जैसे Mobile, Shoes, Watch..."
+      >
+
+      <button onclick="searchAmazon()">
+        Search
+      </button>
+
+    </div>
+
+    <div class="note">
+      Search करने पर आपको Amazon India पर भेजा जाएगा।
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  As an Amazon Associate, I earn from qualifying purchases.
+</footer>
+
+<script>
+function searchAmazon(){
+
+  var product =
+    document.getElementById("product").value.trim();
+
+  if(product === ""){
+    alert("कृपया कोई product नाम लिखें।");
+    return;
+  }
+
+  var url =
+    "https://www.amazon.in/s?k=" +
+    encodeURIComponent(product) +
+    "&tag=a2zt786-21";
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
